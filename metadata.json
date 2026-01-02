@@ -1,0 +1,7 @@
+{
+  "name": "Loanbnb",
+  "description": "A P2P Lending Marketplace where borrowers can browse and reserve loans like cabins, and lenders can list funds with transparent terms and eligibility criteria.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
